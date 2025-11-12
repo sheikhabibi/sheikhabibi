@@ -35,6 +35,4 @@ I'm currently learning how **neural networks and chaos theory** can be applied t
 ![Mujaffar's GitHub Stats](https://github-readme-stats.vercel.app/api?username=sheikhabibi&show_icons=true&&bg_color=00000000)
 
 ---
-
----
 > “Keep learning, keep breaking things, keep rebuilding stronger.”
