@@ -1,13 +1,12 @@
 ## Hi, I'm Mujaffar!
 
- **`Exploring Neural Network–Based Image Encryption | Learning Chaos & AI Security`**
+ **`Exploring Chaos–Based Image Encryption & AI Security`**
 
 ---
 
 ### About Me
-I'm currently learning how **neural networks and chaos theory** can be applied to **image encryption** and **secure communication systems**.  
+I'm currently learning how **chaos theory** can be applied to **image encryption** and **secure communication systems**.  
 
-🧠 Neural Networks & Deep Learning  
 🌀 Chaos Theory & Cryptography  
 🔐 Image Encryption Techniques
 
