@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Mujaffar Sheikh 👋</h1>
+<h1 align="center">Hi, I'm Mujaffar 👋</h1>
 <h3 align="center">Physics | Machine Learning | Software Development</h3>
 
 <p align="center">
