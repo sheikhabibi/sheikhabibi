@@ -46,9 +46,11 @@ I blend an academic background in physics with strong computational and software
 </p>
 
 ---
-### 📊 GitHub Metrics
+### 📊 GitHub Stats
 
-![Mujaffar's Metrics](https://metrics.lecoq.io/sheikhabibi?config.theme=dark)
+<p align="center">
+  <img src="profile-summary-cards-output/github-dark/0-profile-details.svg" alt="Mujaffar's GitHub Stats" />
+</p>
 ---
 <p align="center">
   <i>“Keep learning, keep breaking things, keep rebuilding stronger.”</i>
