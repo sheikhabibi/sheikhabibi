@@ -1,52 +1,80 @@
-<h1 align="center">Hi, I'm Mujaffar 👋</h1>
-<h3 align="center">Physics | Machine Learning | Software Development</h3>
+```bash
+mujaffar@portfolio:~$ whoami
+```
+<div align="center">
+  
+# Mujaffar Sheikh
+### `Physicist | Quant Trader in Training | Software Developer`
 
-<p align="center">
-  <i>MSc Physics @ NIT Durgapur | Competitive Programmer | Tech Enthusiast</i>
-</p>
+![Status](https://img.shields.io/badge/STATUS-ONLINE-00ff00?style=flat-square&labelColor=0a0a0a)
+![Location](https://img.shields.io/badge/origin-NIT_Durgapur-b08dff?style=flat-square&labelColor=0a0a0a)
+![Contact](https://img.shields.io/badge/contact-mujaffar.tech%40gmail.com-888888?style=flat-square&labelColor=0a0a0a)
 
----
+[![GitHub](https://img.shields.io/badge/GitHub-sheikhabibi-181717?style=for-the-badge&logo=github&logoColor=b08dff&labelColor=0a0a0a)](https://github.com/sheikhabibi)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-mujaffar--sheikh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=b08dff&labelColor=0a0a0a)](https://www.linkedin.com/in/mujaffar-sheikh)
+[![LeetCode](https://img.shields.io/badge/LeetCode-mujaffarsheikh-FFA116?style=for-the-badge&logo=leetcode&logoColor=b08dff&labelColor=0a0a0a)](https://leetcode.com/u/mujaffarsheikh/)
+[![Codeforces](https://img.shields.io/badge/Codeforces-xymat-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=b08dff&labelColor=0a0a0a)](https://codeforces.com/profile/xymat)
 
-### 👨‍💻 About Me
+</div>
 
-I blend an academic background in physics with strong computational and software engineering skills. 
+<br>
 
-*   🧠 **Core Focus:** Machine Learning and Deep Learning (TensorFlow, Keras, NumPy).
-*   💻 **Problem Solving:** Actively practicing competitive programming and algorithms using Java and C++.
-*   🔐 **Research:** Exploring data security and applied cryptography schemes.
-*   🎬 **Creative Pursuits:** 3D modeling with Blender and video editing in DaVinci Resolve.
+```bash
+mujaffar@portfolio:~$ ./run diagnostics.sh
+```
 
----
+```
+[OK]   loaded module: physics.core        (M.Sc, systems & complexity)
+[OK]   loaded module: quant.training       (learning to price risk, not just code)
+[OK]   loaded module: competitive_programming
+       > leetcode: ~100 problems solved and counting
+       > codeforces: active rating grind
+[OK]   loaded module: dev_tools
+       > builds small, no-nonsense utilities & browser extensions
+[DONE] 4/4 modules initialized — ready.
+```
 
-### 🛠️ Tech Arsenal
+<br>
 
-**Languages**  
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white" />
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white" />
-</p>
+```bash
+mujaffar@portfolio:~$ cat skills_and_tech.txt
+```
 
-**Libraries & Frameworks**  
-<p align="left">
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
-  <img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=Keras&logoColor=white" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-</p>
+<div align="center">
 
-**Tools & Creative**  
-<p align="left">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/Blender-F5792A?style=for-the-badge&logo=blender&logoColor=white" />
-  <img src="https://img.shields.io/badge/DaVinci_Resolve-CA2030?style=for-the-badge&logo=davinci-resolve&logoColor=white" />
-</p>
+![C++](https://img.shields.io/badge/-C++-0a0a0a?style=flat-square&logo=cplusplus&logoColor=b08dff)
+![Python](https://img.shields.io/badge/-Python-0a0a0a?style=flat-square&logo=python&logoColor=b08dff)
+![Java](https://img.shields.io/badge/-Java-0a0a0a?style=flat-square&logo=java&logoColor=b08dff)
+![JavaScript](https://img.shields.io/badge/-JavaScript-0a0a0a?style=flat-square&logo=javascript&logoColor=b08dff)
+![HTML/CSS](https://img.shields.io/badge/-HTML%2FCSS-0a0a0a?style=flat-square&logo=html5&logoColor=b08dff)
+![Algorithms](https://img.shields.io/badge/-Algorithms-0a0a0a?style=flat-square&logoColor=b08dff)
+![Physics/Math](https://img.shields.io/badge/-Physics%2FMath-0a0a0a?style=flat-square&logoColor=b08dff)
 
----
+</div>
 
-<p align="center">
-  <i>“Keep learning, keep breaking things, keep rebuilding stronger.”</i>
-</p>
+<br>
+
+```bash
+mujaffar@portfolio:~$ ./portfolio --launch
+```
+
+<div align="center">
+
+**[127.0.0.1 — full portfolio site](https://sheikhabibi.github.io/portfolio-website/)**
+
+</div>
+
+<br>
+
+<div align="center">
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=sheikhabibi&theme=dark&background=050505&stroke=1a1a1a&ring=b08dff&fire=b08dff&currStreakLabel=b08dff&sideLabels=888888&dates=888888&currStreakNum=e0e0e0&sideNums=e0e0e0" alt="GitHub Streak" />
+
+</div>
+
+<br>
+
+```bash
+mujaffar@portfolio:~$ echo "rules were made for us to lose."
+mujaffar@portfolio:~$ exit
+```
