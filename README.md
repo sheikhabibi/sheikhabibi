@@ -1,8 +1,7 @@
-```bash
-mujaffar@portfolio:~$ whoami
-```
+<img src="assets/term-whoami.svg" alt="mujaffar@portfolio:~$ whoami" />
+
 <div align="center">
-  
+
 # Mujaffar Sheikh
 ### `Physicist | Quant Trader in Training | Software Developer`
 
@@ -19,9 +18,7 @@ mujaffar@portfolio:~$ whoami
 
 <br>
 
-```bash
-mujaffar@portfolio:~$ ./run diagnostics.sh
-```
+<img src="assets/term-diagnostics.svg" alt="mujaffar@portfolio:~$ ./run diagnostics.sh" />
 
 ```
 [OK]   loaded module: physics.core        (M.Sc, systems & complexity)
@@ -36,9 +33,7 @@ mujaffar@portfolio:~$ ./run diagnostics.sh
 
 <br>
 
-```bash
-mujaffar@portfolio:~$ cat skills_and_tech.txt
-```
+<img src="assets/term-skills.svg" alt="mujaffar@portfolio:~$ cat skills_and_tech.txt" />
 
 <div align="center">
 
@@ -54,9 +49,7 @@ mujaffar@portfolio:~$ cat skills_and_tech.txt
 
 <br>
 
-```bash
-mujaffar@portfolio:~$ ./portfolio --launch
-```
+<img src="assets/term-launch.svg" alt="mujaffar@portfolio:~$ ./portfolio --launch" />
 
 <div align="center">
 
@@ -74,7 +67,4 @@ mujaffar@portfolio:~$ ./portfolio --launch
 
 <br>
 
-```bash
-mujaffar@portfolio:~$ echo "rules were made for us to lose."
-mujaffar@portfolio:~$ exit
-```
+<img src="assets/term-exit.svg" alt='mujaffar@portfolio:~$ echo "rules were made for us to lose." / exit' />
