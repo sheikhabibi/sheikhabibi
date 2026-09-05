@@ -4,7 +4,8 @@
         text-anchor="middle"
         font-family="'Space Mono', monospace"
         font-size="40"
-        font-weight="400">
+        font-weight="500"
+        fill="#EBF4DD">
     Mujaffar Sheikh
   </text>
 </svg>
